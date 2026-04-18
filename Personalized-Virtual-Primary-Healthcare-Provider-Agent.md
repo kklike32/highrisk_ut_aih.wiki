@@ -1,7 +1,12 @@
 ```markdown
 # Project Proposal: AI in Healthcare
 
+***
+
 ## Personalized Virtual Primary Healthcare Provider Agent
+
+***
+
 
 ### 1. Project Overview
 I propose to develop an intelligent, personalized AI agent that functions as a **virtual primary healthcare provider**. The agent will serve as a secure, user-centric digital companion capable of understanding, storing, and analyzing an individual’s complete medical history to deliver tailored, actionable health recommendations in everyday language.
